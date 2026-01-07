@@ -1,0 +1,13 @@
+lead_id,linkedin_profile_url,full_name,job_title,company_name,company_linkedin_url,company_website,industry,location,company_size,
+
+product_summary,
+
+user_posts_summary,company_posts_summary,company_news_summary,
+
+lead_score,lead_score_reason,
+
+contact_requested,contact_requested_at,
+connection_status,connection_checked_at,
+message_sent,message_sent_at,
+
+last_updated_at,workflow_version
